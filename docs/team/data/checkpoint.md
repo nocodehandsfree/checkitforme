@@ -8,7 +8,7 @@
 - Path locks (`.claude/locks` + `.unlock`) · copy · sprawl · compute · build stamp · section INDEX ·
   handoff nudge · LOOK gate (`app.html` blocked until `render-comps.ts` writes
   `.claude/state/comp-rendered`, never hand-touch it) · NAV gate (Admin nav frozen to
-  `.claude/nav-allowlist`) · turn-1 "recite the box" · reply lock.
+  `.claude/nav-allowlist`) · turn-1 "recite the box". The reply lock is OFF (owner 08-08).
 - Locked: src/voice/** · public/checkit.html · src/calls/recipe.ts · tree-learn.ts · data/stores-master/**
   · both intel jsons (the DB stays the live store source).
 

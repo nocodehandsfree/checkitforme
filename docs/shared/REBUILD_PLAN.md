@@ -43,7 +43,8 @@ block bad behavior. If a hook blocks you, do exactly what it says. Never work ar
   `docs/design/comps/inbox/`. Retired persona checkpoints are in `docs/archive/team/` / git history.
 - Phase 5 — DONE (2026-07-23). Every CLAUDE.md rule a gate now enforces was deleted; CLAUDE.md is
   under 100 lines; START-HERE + the boot prompts were swept the same way. The owner-reply rules became
-  the project OUTPUT STYLE (`.claude/output-styles/check-owner-reply.md`, set as the project default),
+  the project OUTPUT STYLE (`.claude/output-styles/check-owner-reply.md`; TURNED OFF 08-08 on the
+  owner's word, the file stays on disk and is no longer set as the project default),
   so every session carries answer-first replies at the system level — no longer a CLAUDE.md section.
 - Phase 6 — DONE (2026-07-23). DOC LAW: every living doc has a hard size cap (STATE.md ~40 · checkpoints
   60 · CLAUDE.md 100); updating a doc REPLACES stale content, never appends (history lives in git). The

@@ -22,9 +22,10 @@ promotes) · **support** (customer-chat agent). **External:** CD submits design 
 each specialist session; work outside the box → write `PM: <note>` in your checkpoint and stop.
 
 ## How you reply + how you work
-- **Reply rules are LOCKED (owner, 08-04): `.claude/output-styles/check-owner-reply.md` is the ONE source**
-  (rules + lexicon; machine-locked, pasted into every turn). Write your facts, then `bash
-  scripts/check-reply.sh <draft>`: a renderer puts them in his voice, facts verified, and you send that.
+- **Writing to the owner (the reply lock is OFF, owner 08-08 — he needed to move quicker).** No checker,
+  no rules file, no `scripts/check-reply.sh`. Just write like a smart friend texting him: answer first,
+  plain everyday sentences, real names always (ElevenLabs is ElevenLabs), one screen, no flattery or
+  filler. He turns the old machinery back on by asking; nothing was deleted.
 - **Done = demonstrated, never claimed.** Report as: **Built** (one line) · **Drove it**
   (`URL → action → what I saw`, or `NOT verified: X` + why, or blind spot → "pushed, check your phone")
   · **Left** (what you did not check). "Should work" is banned. `bash scripts/verify-live.sh` output is
